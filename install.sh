@@ -84,8 +84,7 @@ SYMLINK="$INSTALL_DIR/reconx"
 
 cat > "$SYMLINK" << SCRIPT
 #!/usr/bin/env bash
-source "$(pwd)/.venv/bin/activate"
-python3 "$RECONX_PATH" "\$@"
+"$(pwd)/.venv/bin/python3" "$RECONX_PATH" "\$@"
 SCRIPT
 chmod +x "$SYMLINK"
 
