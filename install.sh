@@ -65,14 +65,14 @@ else
 fi
 
 source .venv/bin/activate
-pip install --upgrade pip --quiet
+"$PWD/.venv/bin/python3" -m pip install --upgrade pip --quiet
 
 # ── Install dependencies ──────────────────────────────────────
 echo ""
 echo -e "${CYAN}[*] Installing Python dependencies...${RESET}"
 # Note: setuptools<70.0.0 is required for python-Wappalyzer
-pip install "setuptools<70.0.0" --quiet
-pip install -r requirements.txt --quiet
+"$PWD/.venv/bin/python3" -m pip install "setuptools<70.0.0" --quiet
+"$PWD/.venv/bin/python3" -m pip install -r requirements.txt --quiet
 echo -e "${GREEN}[✓] Dependencies installed${RESET}"
 
 # ── Create symlink ────────────────────────────────────────────
